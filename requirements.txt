@@ -1,1 +1,1 @@
-rds-core>=0.1.2
+rds-core>=0.2.5
